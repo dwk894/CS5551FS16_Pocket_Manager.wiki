@@ -14,8 +14,7 @@ https://github.com/dwk894/CS5551FS16_Pocket_Manager/blob/master/Documentation/Pr
 
 Below is a link to our Integrated Source Code
 
-https://github.com/dwk894/CS5551FS16_Pocket_Manager/tree/master/Source/Pocket_Manager
-
+https://github.com/dwk894/CS5551FS16_Pocket_Manager/tree/master/Final_Organized_Code/Pocket_Manager
 
 Contact Josh at jwnf7b@mail.umkc.edu with any questions. 
 
